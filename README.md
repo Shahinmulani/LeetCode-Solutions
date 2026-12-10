@@ -14,6 +14,7 @@ Data Structure and Algorithm
 | [0704-binary-search](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [1202-smallest-string-with-swaps](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -26,6 +27,7 @@ Data Structure and Algorithm
 | [0268-missing-number](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Sorting
@@ -111,4 +113,8 @@ Data Structure and Algorithm
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
