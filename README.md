@@ -68,12 +68,14 @@ Data Structure and Algorithm
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
 | [0115-distinct-subsequences](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0115-distinct-subsequences) |
 | [0344-reverse-string](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [1202-smallest-string-with-swaps](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3983-subsequence-after-one-replacement](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
