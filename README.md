@@ -16,6 +16,7 @@ Data Structure and Algorithm
 | [1331-rank-transform-of-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3904-smallest-stable-index-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -79,12 +80,14 @@ Data Structure and Algorithm
 ## Prefix Sum
 |  |
 | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3904-smallest-stable-index-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0115-distinct-subsequences](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Tree
 |  |
 | ------- |
@@ -119,4 +122,8 @@ Data Structure and Algorithm
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
