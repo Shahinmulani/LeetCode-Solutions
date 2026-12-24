@@ -2,15 +2,15 @@ class Solution {
   public:
     void pushZerosToEnd(vector<int>& arr) {
         // code here
-        int left = 0;
-        int right = 0;
-        
-        while(right < arr.size()){
-            if(arr[right] != 0){
-                swap(arr[left], arr[right]);
-                left++;
+        int j = 0;
+        for(int i = 0; i < arr.size(); i++){
+            if(arr[i] != 0){
+                swap(arr[i], arr[j]);
+                j++;
             }
-             right++;
         }
     }
 };
+
+//- i = explorer: scans every element.
+//- j = placement pointer: marks where the next non-zero element should go.
