@@ -7,6 +7,7 @@ Data Structure and Algorithm
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0053-maximum-subarray](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0268-missing-number) |
@@ -93,6 +94,7 @@ Data Structure and Algorithm
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0115-distinct-subsequences](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -144,4 +146,8 @@ Data Structure and Algorithm
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
