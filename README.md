@@ -44,6 +44,7 @@ Data Structure and Algorithm
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3870-count-commas-in-range](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
@@ -57,10 +58,12 @@ Data Structure and Algorithm
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
@@ -101,6 +104,7 @@ Data Structure and Algorithm
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
