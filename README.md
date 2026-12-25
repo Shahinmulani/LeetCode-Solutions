@@ -13,6 +13,7 @@ Data Structure and Algorithm
 | [0217-contains-duplicate](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [1202-smallest-string-with-swaps](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
@@ -30,6 +31,7 @@ Data Structure and Algorithm
 | [0001-two-sum](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1202-smallest-string-with-swaps](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -90,6 +92,7 @@ Data Structure and Algorithm
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3904-smallest-stable-index-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Dynamic Programming
