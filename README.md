@@ -22,6 +22,7 @@ Data Structure and Algorithm
 | [2295-replace-elements-in-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3904-smallest-stable-index-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -63,6 +64,7 @@ Data Structure and Algorithm
 | ------- |
 | [0268-missing-number](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0672-bulb-switcher-ii](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Breadth-First Search
 |  |
@@ -104,6 +106,7 @@ Data Structure and Algorithm
 | [0152-maximum-product-subarray](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Tree
 |  |
 | ------- |
@@ -155,4 +158,16 @@ Data Structure and Algorithm
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
