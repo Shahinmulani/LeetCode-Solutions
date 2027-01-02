@@ -35,6 +35,7 @@ Data Structure and Algorithm
 | [0560-subarray-sum-equals-k](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1202-smallest-string-with-swaps](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -88,6 +89,7 @@ Data Structure and Algorithm
 | [0115-distinct-subsequences](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0115-distinct-subsequences) |
 | [0344-reverse-string](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [1202-smallest-string-with-swaps](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3983-subsequence-after-one-replacement](https://github.com/Shahinmulani/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
